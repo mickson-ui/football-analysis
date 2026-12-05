@@ -9,3 +9,4 @@ Each project lives in its own folder with its code, data, charts and a README ex
 | Project | Type of analysis | Competition & season | Date | Folder |
 | --- | --- | --- | --- | --- |
 | Czech First League xG over/under-performance | Team performance vs expected goals (xG, xPts) | Czech First League 2026/27 (16 matches per team) | Dec 2026 | [czech-league-xg/](czech-league-xg/) |
+| Home advantage trends | Home vs away results, SQL (DuckDB) with significance tests | Europe's top 5 leagues, 2016/17–2026/27 | Dec 2026 | [home-advantage/](home-advantage/) |

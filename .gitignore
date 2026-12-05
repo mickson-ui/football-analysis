@@ -226,3 +226,4 @@ __marimo__/
 
 # Raw scraped pages are generated locally, not committed
 czech-league-xg/data/*.html
+home-advantage/data/
