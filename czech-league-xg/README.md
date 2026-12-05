@@ -7,11 +7,11 @@ Cross-check source: predictstats.com https://predictstats.com/en/stats/czech-fir
 ## Reproduce
     python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
     .venv/bin/python czech_xg_analysis.py            # fetch live + rebuild
-    .venv/bin/python czech_xg_analysis.py --offline  # rebuild from saved data/xgedge_table_raw.html
+    .venv/bin/python czech_xg_analysis.py --offline  # re-run from the raw page saved by an earlier online run
 
 ## Files
 - czech_xg_analysis.py : fetch -> clean -> analyse -> plot (commented)
-- data/xgedge_table_raw.html : the raw page as fetched on 4 Dec 2026
+- data/xgedge_table_raw.html : the raw page, saved locally on each online run (not committed to the repo; the cleaned CSV is)
 - data/czech_first_league_2026_27_xg.csv : tidy per-team table
 - charts/01..04 *.png : scatter, attack diverging bars, defence diverging bars, points vs xPts
 

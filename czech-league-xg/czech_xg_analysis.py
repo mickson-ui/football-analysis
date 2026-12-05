@@ -5,7 +5,7 @@ Who's beating their xG in the Czech top flight?  (Czech First League 2026/27, to
 One script, four stages: FETCH -> CLEAN -> ANALYSE -> PLOT.
 
 Run:  python czech_xg_analysis.py            (fetches live data, then rebuilds everything)
-      python czech_xg_analysis.py --offline  (re-uses the saved raw HTML in data/ - fully reproducible)
+      python czech_xg_analysis.py --offline  (re-uses raw HTML saved in data/ by an earlier online run)
 
 Requirements: pandas, matplotlib, requests, lxml   (pip install pandas matplotlib requests lxml)
 
