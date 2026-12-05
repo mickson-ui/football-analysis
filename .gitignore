@@ -223,3 +223,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw scraped pages are generated locally, not committed
+czech-league-xg/data/*.html
